@@ -1,13 +1,5 @@
 # Table 6: Recommendation source URLs
 
-This inventory lists the archived URL-level evidence links associated with the recommendation rows in Table 6. Legacy BP1-BP12 identifiers are shown as REC1-REC12 to match the current manuscript.
-
-## Scope of this inventory
-
-- There are 39 distinct recorded URLs, including language and tool variants.
-- These are links from the archived source-correspondence records, not a new source-screening result. Do not equate this URL count with the manuscript's count of 10 matrix-linked sources or 11 screened recommendation sources.
-- The underlying crosswalk is marked `agent_semantic_crosswalk_proposal_not_human_adjudicated`. The row associations below preserve that status; exporting them does not turn them into independently validated source support.
-
 ## URLs by provider
 
 ### AGENTS.md Project
@@ -79,6 +71,3 @@ This inventory lists the archived URL-level evidence links associated with the r
 | P067 | REC4 | <https://github.blog/ai-and-ml/github-copilot/5-tips-for-writing-better-custom-instructions-for-copilot/> |
 | P063 | REC5 | <https://github.blog/changelog/2025-01-21-custom-repository-instructions-are-now-available-for-copilot-on-github-com-public-preview/> |
 
-## Reading the source correspondences
-
-A URL can support a particular clause or applicability condition rather than every clause of a recommendation. The current table groups sources by provider; this inventory expands those groups into their recorded pages. It does not add support to a blank table cell or replace the paper's source-selection ledger.
