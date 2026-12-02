@@ -1,0 +1,83 @@
+{
+  "export_date": "2026-12-02",
+  "unique_collected_threads": 4707,
+  "candidate_sentence_records": 4263,
+  "unique_candidate_thread_urls": 1737,
+  "by_source": [
+    {
+      "search_term": "AGENTS.md",
+      "source_kind": "discussion",
+      "collected_threads": 1424,
+      "candidate_sentence_records": 744,
+      "matched_candidate_threads": 417,
+      "candidate_ids_outside_source": 0
+    },
+    {
+      "search_term": "CLAUDE.md",
+      "source_kind": "discussion",
+      "collected_threads": 1668,
+      "candidate_sentence_records": 853,
+      "matched_candidate_threads": 514,
+      "candidate_ids_outside_source": 0
+    },
+    {
+      "search_term": "AGENTS.md",
+      "source_kind": "issue_or_pr",
+      "collected_threads": 863,
+      "candidate_sentence_records": 799,
+      "matched_candidate_threads": 251,
+      "candidate_ids_outside_source": 26
+    },
+    {
+      "search_term": "CLAUDE.md",
+      "source_kind": "issue_or_pr",
+      "collected_threads": 1042,
+      "candidate_sentence_records": 1867,
+      "matched_candidate_threads": 614,
+      "candidate_ids_outside_source": 14
+    }
+  ],
+  "source_sha256": {
+    "github_discussions_agents_md_exact_full_comments_with_replies/agents_md_discussions_threads.csv": "87691e4389504061dfd9d919bcf25bc12f212f357654ec93c610378bfb6bcb51",
+    "agents_md_sentence_r0_r4/agents_md_sentence_r2_r4_candidates.csv": "446e1cfd64d1906c3b7b27fc79a039e5ea17ea2d0e807e5e012511fb1ac7d6b5",
+    "github_discussions_claude_md_exact_full_comments/agents_md_discussions_threads.csv": "7d9da026d6a665e75a6b3446516761c09e9c2b3d061e84b12e70e85c1e1940dc",
+    "claude_md_sentence_r0_r4/claude_md_sentence_r2_r4_candidates.csv": "8fa813ed6b7de93cf32fbe1a51ea67a74ccec83a8681ea142c71b84b556e7bdc",
+    "github_instruction_issues_prs_selected_repos_graphql/instruction_issues_prs_threads.csv": "b518ae6f890230e70859416bf3dcdf041fc123b395be0c35e84eef7f004664f1",
+    "selected_repos_issue_pr_agents_md_r0_r4/agents_md_issue_pr_sentence_r2_r4_candidates.csv": "5a2ebe0405625fe9572d6dd772b846701fba69f4efc2c235909123e6cd46ac56",
+    "selected_repos_issue_pr_claude_md_r0_r4/claude_md_issue_pr_sentence_r2_r4_candidates.csv": "13818b22846ec009e7be8dd384ceaa18fc19eb887423b0e26068a18834791ab4"
+  },
+  "manuscript_source_sha256": "4e764cfed491729fac6f3752894d73ac12d3ef0f9edcdfa74c16a18b63aead0e",
+  "metadata_only": true,
+  "network_requests": 0,
+  "paper_modified": false,
+  "previous_manuscript_source_sha256": "74af1560de9beb75e34f592ef2742ad3fb7fa40e901b7410bdc95d1b1d023158",
+  "manuscript_mapping_updated": "2026-12-03",
+  "current_taxonomy_mapping": {
+    "D1": "D1",
+    "D2": "D2",
+    "D3": "D3",
+    "D4": "D7",
+    "D5": "D8",
+    "D6": "D5",
+    "D7": "D4",
+    "D8": "D6"
+  },
+  "current_recommendation_count": 11,
+  "current_recommendation_ids": [
+    "REC1",
+    "REC2",
+    "REC3",
+    "REC4",
+    "REC5",
+    "REC6",
+    "REC7",
+    "REC8",
+    "REC9",
+    "REC10",
+    "REC11"
+  ],
+  "historical_collection_indexes_unchanged": {
+    "collected-github-threads.csv": "09b90ffe92888a956a41165252ab26b4d605b2315c9feba5952f6a063f766bf9",
+    "screening-record-index.csv": "b0cb4212ea8aa78923f5b239c0da957c47af8359b5806002d012c1eaf8d0d7bb"
+  }
+}
