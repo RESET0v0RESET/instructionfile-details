@@ -22,4 +22,3 @@ Sources used to synthesize the nine semantic components in Table 4. Source title
 | Anthropic | Project layout and architectural decisions; build/test commands; coding standards and naming conventions; common workflows. |
 | GitHub Copilot | High-level details; project layout; bootstrap/build/test/run guidance; build instructions. |
 
-The entries summarize the mapping in the paper; they are not verbatim quotations. A missing entry in Table 4 does not mean that the provider never discusses that topic.
